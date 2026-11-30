@@ -1,5 +1,72 @@
 [
   {
+    "id": "e6530caf0579f91e",
+    "title": "Des maisons de 50 à 70 m² avec des WC dans la salle de bains d'un côté, des villas de plus…",
+    "category": "Marché immobilier",
+    "date": "Mon, 30 Nov 2026 05:04:08 GMT",
+    "published": "Mon, 30 Nov 2026 05:04:08 GMT",
+    "excerpt": "La surface habitable des maisons neuves a diminué entre 2019 et 2026 en France. La médiane est passée de 102 à 98,7 mètres carrés selon les données recueillies par le Pôle Habitat de la Fédération française du Bâtiment.",
+    "summary": "La surface habitable des maisons neuves a diminué entre 2019 et 2026 en France. La médiane est passée de 102 à 98,7 mètres carrés selon les données recueillies par le Pôle Habitat de la Fédération française du Bâtiment.",
+    "description": "La surface habitable des maisons neuves a diminué entre 2019 et 2026 en France. La médiane est passée de 102 à 98,7 mètres carrés selon les données recueillies par le Pôle Habitat de la Fédération française du Bâtiment.",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "BFM Immo",
+    "source_url": "https://www.bfmtv.com/immobilier/construction/des-maisons-de-50-a-70-m2-avec-des-wc-dans-la-salle-de-bains-d-un-cote-des-villas-de-plus-de-200-m2-de-l-autre-dans-l-immobilier-aussi-la-classe-moyenne-disparait_AV-202611300077.html",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "La conjoncture immobilière n'est pas au beau fixe.",
+          "Signe de la crise qui touche encore le secteur, les surfaces habitables des maisons individuelles continuent de diminuer d'année en année."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "La superficie médiane d'une maison neuve est ainsi passée de 102 mètres carrés en 2019, à 98,7 mètres carrés en 2026 selon le Pôle Habitat de la Fédération française du Bâtiment.",
+          "Cela signifie que la moitié des maisons construites en France font aujourd'hui moins de 98,7 mètres carrés."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "La conjoncture immobilière n'est pas au beau fixe.",
+          "Signe de la crise qui touche encore le secteur, les surfaces habitables des maisons individuelles continuent de diminuer d'année en année."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "La superficie médiane d'une maison neuve est ainsi passée de 102 mètres carrés en 2019, à 98,7 mètres carrés en 2026 selon le Pôle Habitat de la Fédération française du Bâtiment.",
+          "Cela signifie que la moitié des maisons construites en France font aujourd'hui moins de 98,7 mètres carrés."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BFM Immo",
+        "url": "https://www.bfmtv.com/immobilier/construction/des-maisons-de-50-a-70-m2-avec-des-wc-dans-la-salle-de-bains-d-un-cote-des-villas-de-plus-de-200-m2-de-l-autre-dans-l-immobilier-aussi-la-classe-moyenne-disparait_AV-202611300077.html"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-11-30T08:51:28.063547+00:00",
+    "content_available": true
+  },
+  {
     "id": "ab792df2b3a905a7",
     "title": "Immobilier : Les hauts, les bas et les débats",
     "category": "Marché immobilier",
@@ -285,14 +352,14 @@
         "title": "Les faits à retenir",
         "paragraphs": [
           "Les quartiers où plus de la moitié des habitants sont immigrés ou descendants d'immigrés, issus de pays non occidentaux, passent dans la catégorie “ghetto”.",
-          "Activez ou désactivez la lecture automatique des aperçus vidéo lorsque vous consultez franceinfo."
+          "France Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"L’actu à 18h30\" et elle est susceptible d'être personnalisée."
         ]
       },
       {
         "title": "Les précisions apportées par la source",
         "paragraphs": [
-          "France Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"L’actu à 18h30\" et elle est susceptible d'être personnalisée.",
-          "En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants."
+          "En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants.",
+          "En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports."
         ]
       },
       {
@@ -307,14 +374,14 @@
         "title": "Les faits à retenir",
         "paragraphs": [
           "Les quartiers où plus de la moitié des habitants sont immigrés ou descendants d'immigrés, issus de pays non occidentaux, passent dans la catégorie “ghetto”.",
-          "Activez ou désactivez la lecture automatique des aperçus vidéo lorsque vous consultez franceinfo."
+          "France Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"L’actu à 18h30\" et elle est susceptible d'être personnalisée."
         ]
       },
       {
         "title": "Les précisions apportées par la source",
         "paragraphs": [
-          "France Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"L’actu à 18h30\" et elle est susceptible d'être personnalisée.",
-          "En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants."
+          "En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants.",
+          "En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports."
         ]
       },
       {
@@ -3835,73 +3902,5 @@
     "status": "published",
     "created_at": "2026-11-04T10:22:47.245012+00:00",
     "content_available": false
-  },
-  {
-    "id": "896d894a1b82a97a",
-    "title": "Immobilier : une baisse des prix avec la fin de la génération du baby-boom ?",
-    "category": "Marché immobilier",
-    "date": "Tue, 03 Nov 2026 20:00:02 +0100",
-    "published": "Tue, 03 Nov 2026 20:00:02 +0100",
-    "excerpt": "Avec le vieillissement des baby-boomers, de très nombreux logements pourraient arriver sur le marché et faire baisser les prix. Mais les effets de cette \"grande transmission\", lors de laquelle 9 000 milliards d’euros von",
-    "summary": "Avec le vieillissement des baby-boomers, de très nombreux logements pourraient arriver sur le marché et faire baisser les prix. Mais les effets de cette \"grande transmission\", lors de laquelle 9 000 milliards d’euros von",
-    "description": "Avec le vieillissement des baby-boomers, de très nombreux logements pourraient arriver sur le marché et faire baisser les prix. Mais les effets de cette \"grande transmission\", lors de laquelle 9 000 milliards d’euros von",
-    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=85",
-    "source_name": "Franceinfo",
-    "source_url": "https://www.franceinfo.fr/economie/immobilier/immobilier-une-baisse-des-prix-avec-la-fin-de-la-generation-du-baby-boom_8266262.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Avec le vieillissement des baby-boomers, de très nombreux logements pourraient arriver sur le marché et faire baisser les prix.",
-          "Midterms : qui de Dan Sullivan ou de Dan Sullivan deviendra sénateur de l'Alaska ?"
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Vous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google.",
-          "France Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"L’actu à 18h30\" et elle est susceptible d'être personnalisée."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Avec le vieillissement des baby-boomers, de très nombreux logements pourraient arriver sur le marché et faire baisser les prix.",
-          "Midterms : qui de Dan Sullivan ou de Dan Sullivan deviendra sénateur de l'Alaska ?"
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Vous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google.",
-          "France Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"L’actu à 18h30\" et elle est susceptible d'être personnalisée."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "body": "Les faits essentiels\n\nAvec le vieillissement des baby-boomers, de très nombreux logements pourraient arriver sur le marché et faire baisser les prix.\n\nMais les effets de cette \"grande transmission\", lors de laquelle 9 000 milliards d’euros vont être transmis en héritage, dépendront surtout de l’endroit où l’on cherche à acheter... et à vendre.\n\nMidterms : qui de Dan Sullivan ou de Dan Sullivan deviendra sénateur de l'Alaska ?\n\nLes autres informations\n\nVous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google.\n\nMobilisation du 5 novembre : le ministère de l'Education nationale estime à 17,54% le taux de grévistes dans le premier degré public jeudi \"Il y a un climat d’agressivité générale\" : ce que montrent les chiffres des violences motorisées dont sont victimes les cyclistes en France Revalorisation des salaires, services publics, \"justice fiscale\"...\n\nCe qu'il faut vérifier\n\nComparer les données avec celles du marché local avant de prendre une décision.\n\nSource et références\n\nPublication : Franceinfo\n\nAdresse : https://www.franceinfo.fr/economie/immobilier/immobilier-une-baisse-des-prix-avec-la-fin-de-la-generation-du-baby-boom_8266262.html#xtor=RSS-3-%5Bgeneral%5D\n\nCette synthèse automatique ne remplace pas la consultation de l'article original.",
-    "status": "published",
-    "created_at": "2026-11-04T10:17:33.545385+00:00",
-    "sources": [
-      {
-        "title": "Franceinfo",
-        "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-une-baisse-des-prix-avec-la-fin-de-la-generation-du-baby-boom_8266262.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
-      }
-    ],
-    "content_available": true
   }
 ]
