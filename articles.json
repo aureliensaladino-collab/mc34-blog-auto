@@ -1,5 +1,72 @@
 [
   {
+    "id": "c519ece2eb7d06b5",
+    "title": "Il ne faut plus que 4,1 années de revenus pour acheter un logement contre 4,8 en 2022",
+    "category": "Marché immobilier",
+    "date": "Fri, 04 Dec 2026 05:11:42 GMT",
+    "published": "Fri, 04 Dec 2026 05:11:42 GMT",
+    "excerpt": "Les acheteurs ne mobilisent plus que 4,1 ans de revenus pour acheter un logement en moyenne en novembre 2026, contre 4,3 ans fin 2025... Signe que l'achat d'un bien immobilier n'est plus possible pour une large frange de",
+    "summary": "Les acheteurs ne mobilisent plus que 4,1 ans de revenus pour acheter un logement en moyenne en novembre 2026, contre 4,3 ans fin 2025... Signe que l'achat d'un bien immobilier n'est plus possible pour une large frange de",
+    "description": "Les acheteurs ne mobilisent plus que 4,1 ans de revenus pour acheter un logement en moyenne en novembre 2026, contre 4,3 ans fin 2025... Signe que l'achat d'un bien immobilier n'est plus possible pour une large frange de",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "BFM Immo",
+    "source_url": "https://www.bfmtv.com/immobilier/credit-emprunt/il-ne-faut-plus-que-4-1-annees-de-revenus-pour-acheter-un-logement-contre-4-8-en-2022-une-bonne-nouvelle-apparente-qui-cache-une-realite-bien-moins-rejouissante_AN-202612040107.html",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Il avait grimpé à 4,8 au premier trimestre 2022.",
+          "En 2026, les salaires ont certes \"progressé de 1%\" selon l'organisme, mais le coût d'achat des logements, lui, \"a progressé plus de deux fois plus vite\", de 2,3% sur un an en novembre."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Résultat, un tri s'est opéré: les ménages modestes, sans apport personnel important, sont en grande partie exclus du marché de l'acquisition.",
+          "Au contraire, les ménages plus aisés et secundo accédants (après revente) se sont renforcés."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Il avait grimpé à 4,8 au premier trimestre 2022.",
+          "En 2026, les salaires ont certes \"progressé de 1%\" selon l'organisme, mais le coût d'achat des logements, lui, \"a progressé plus de deux fois plus vite\", de 2,3% sur un an en novembre."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Résultat, un tri s'est opéré: les ménages modestes, sans apport personnel important, sont en grande partie exclus du marché de l'acquisition.",
+          "Au contraire, les ménages plus aisés et secundo accédants (après revente) se sont renforcés."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BFM Immo",
+        "url": "https://www.bfmtv.com/immobilier/credit-emprunt/il-ne-faut-plus-que-4-1-annees-de-revenus-pour-acheter-un-logement-contre-4-8-en-2022-une-bonne-nouvelle-apparente-qui-cache-une-realite-bien-moins-rejouissante_AN-202612040107.html"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-05T16:19:11.785220+00:00",
+    "content_available": true
+  },
+  {
     "id": "d6d449292b69f316",
     "title": "Tourisme : malgré un été marqué par les canicules, l'Hérault et Montpellier tirent leur…",
     "category": "Tourisme",
@@ -3848,73 +3915,6 @@
     ],
     "status": "published",
     "created_at": "2026-11-08T08:04:41.314227+00:00",
-    "content_available": true
-  },
-  {
-    "id": "6773eb51d3d73995",
-    "title": "\"Un pays de propriétaires\" : pourquoi y a-t-il si peu de logements sociaux en Espagne ?",
-    "category": "Marché immobilier",
-    "date": "Fri, 06 Nov 2026 13:59:31 +0100",
-    "published": "Fri, 06 Nov 2026 13:59:31 +0100",
-    "excerpt": "La crise du logement en Espagne résulte de plusieurs décennies de politiques ayant privilégié l'accession à la propriété au détriment du logement locatif social. Cette politique a conduit le pays à disposer de l'un des p",
-    "summary": "La crise du logement en Espagne résulte de plusieurs décennies de politiques ayant privilégié l'accession à la propriété au détriment du logement locatif social. Cette politique a conduit le pays à disposer de l'un des p",
-    "description": "La crise du logement en Espagne résulte de plusieurs décennies de politiques ayant privilégié l'accession à la propriété au détriment du logement locatif social. Cette politique a conduit le pays à disposer de l'un des p",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "source_name": "Franceinfo",
-    "source_url": "https://www.franceinfo.fr/monde/espagne/un-pays-de-proprietaires-pourquoi-y-a-t-il-si-peu-de-logements-sociaux-en-espagne_8270816.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "La crise du logement en Espagne résulte de plusieurs décennies de politiques ayant privilégié l'accession à la propriété au détriment du logement locatif social.",
-          "Cette politique a conduit le pays à disposer de l'un des parcs de logements locatifs sociaux les plus faibles d'Europe, comme l'explique le média public espagnol RTVE dans cet article."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Mais derrière cette urgence sociale se cache une défaillance structurelle qui persiste depuis des décennies : l'Espagne possède l'un des plus faibles parcs de logements publics en Europe.",
-          "Selon le ministère du Logement et de l'Agenda urbain, l'Espagne compte environ 318 000 logements sociaux locatifs publics, représentant seulement 1,72% du total des ménages du pays."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "La crise du logement en Espagne résulte de plusieurs décennies de politiques ayant privilégié l'accession à la propriété au détriment du logement locatif social.",
-          "Cette politique a conduit le pays à disposer de l'un des parcs de logements locatifs sociaux les plus faibles d'Europe, comme l'explique le média public espagnol RTVE dans cet article."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Mais derrière cette urgence sociale se cache une défaillance structurelle qui persiste depuis des décennies : l'Espagne possède l'un des plus faibles parcs de logements publics en Europe.",
-          "Selon le ministère du Logement et de l'Agenda urbain, l'Espagne compte environ 318 000 logements sociaux locatifs publics, représentant seulement 1,72% du total des ménages du pays."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Franceinfo",
-        "url": "https://www.franceinfo.fr/monde/espagne/un-pays-de-proprietaires-pourquoi-y-a-t-il-si-peu-de-logements-sociaux-en-espagne_8270816.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-07T08:02:52.495591+00:00",
     "content_available": true
   }
 ]
