@@ -1,5 +1,72 @@
 [
   {
+    "id": "1c7d0bcdcf901929",
+    "title": "Les réformes du DPE auront permis de faire sortir 1,15 million de logements de la…",
+    "category": "Marché immobilier",
+    "date": "Sat, 12 Dec 2026 16:16:13 +0100",
+    "published": "Sat, 12 Dec 2026 16:16:13 +0100",
+    "excerpt": "Ces changements de législation ont surtout concerné les logements du parc locatif privé, où les appartements de petite taille et chauffés à l'électrique sont plus fréquents. Ainsi, le nombre de passoires parmi les appart",
+    "summary": "Ces changements de législation ont surtout concerné les logements du parc locatif privé, où les appartements de petite taille et chauffés à l'électrique sont plus fréquents. Ainsi, le nombre de passoires parmi les appart",
+    "description": "Ces changements de législation ont surtout concerné les logements du parc locatif privé, où les appartements de petite taille et chauffés à l'électrique sont plus fréquents. Ainsi, le nombre de passoires parmi les appart",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "Franceinfo",
+    "source_url": "https://www.franceinfo.fr/economie/immobilier/reforme-du-logement/les-reformes-du-dpe-auront-permis-de-faire-sortir-1-15-million-de-logements-de-la-categorie-passoires-thermiques-d-ici-2027_8326707.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Ces changements de législation ont surtout concerné les logements du parc locatif privé, où les appartements de petite taille et chauffés à l'électrique sont plus fréquents.",
+          "Ainsi, le nombre de passoires parmi les appartements en location est passé de 1,6 million en 2024 (11,7% du parc) à 1,04 million en 2026."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Sont considérés comme des passoires thermiques les logements classés F ou G.",
+          "Cette modification a fait sortir 700 000 logements de la catégorie des passoires énergétiques."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Ces changements de législation ont surtout concerné les logements du parc locatif privé, où les appartements de petite taille et chauffés à l'électrique sont plus fréquents.",
+          "Ainsi, le nombre de passoires parmi les appartements en location est passé de 1,6 million en 2024 (11,7% du parc) à 1,04 million en 2026."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Sont considérés comme des passoires thermiques les logements classés F ou G.",
+          "Cette modification a fait sortir 700 000 logements de la catégorie des passoires énergétiques."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Franceinfo",
+        "url": "https://www.franceinfo.fr/economie/immobilier/reforme-du-logement/les-reformes-du-dpe-auront-permis-de-faire-sortir-1-15-million-de-logements-de-la-categorie-passoires-thermiques-d-ici-2027_8326707.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-12T23:02:17.172870+00:00",
+    "content_available": true
+  },
+  {
     "id": "3434f3144ac638d0",
     "title": "Jusqu'à 70.000 euros donnés sans impôt par chaque parent, un prêt à taux zéro même sur…",
     "category": "Marché immobilier",
@@ -3850,73 +3917,6 @@
     ],
     "status": "published",
     "created_at": "2026-11-17T08:24:54.644205+00:00",
-    "content_available": true
-  },
-  {
-    "id": "59c5a275c7ad5174",
-    "title": "Le projet de loi sur le logement examiné à l'Assemblée \"va uniquement dans le sens des…",
-    "category": "Marché immobilier",
-    "date": "Mon, 16 Nov 2026 12:29:37 +0100",
-    "published": "Mon, 16 Nov 2026 12:29:37 +0100",
-    "excerpt": "Le directeur de la Fondation, Manuel Domergue, estime que le projet de loi qui doit permettre la remise sur le marché locatif des passoires énergétiques sous conditions de travaux est un \"sursis supplémentaire\" pour les ",
-    "summary": "Le directeur de la Fondation, Manuel Domergue, estime que le projet de loi qui doit permettre la remise sur le marché locatif des passoires énergétiques sous conditions de travaux est un \"sursis supplémentaire\" pour les ",
-    "description": "Le directeur de la Fondation, Manuel Domergue, estime que le projet de loi qui doit permettre la remise sur le marché locatif des passoires énergétiques sous conditions de travaux est un \"sursis supplémentaire\" pour les ",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "source_name": "Franceinfo",
-    "source_url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/le-projet-de-loi-sur-le-logement-examine-a-l-assemblee-va-uniquement-dans-le-sens-des-bailleurs-denonce-la-fondation-pour-le-logement-des-defavorises_8284769.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Or cette obligation de rénovation date de 2015. \"On n'a pris personne par surprise\" , souligne-t-il.",
-          "La Fondation pour le logement des défavorisés \"n'est pas opposée\" à la location de ces passoires dans des cas particuliers ou quand le bailleur \"s'est engagé\" à réaliser des travaux."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Notre but est de les rénover pour qu'ils rentrent dans le marché légal où la loi impose de louer des logements en bon état énergique\" , avance Manuel Domergue.",
-          "Il appelle les candidats à la présidentielle à prendre \"l'engagement que plus personne ne dorme à la rue dans le prochain quinquennat\"."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Or cette obligation de rénovation date de 2015. \"On n'a pris personne par surprise\" , souligne-t-il.",
-          "La Fondation pour le logement des défavorisés \"n'est pas opposée\" à la location de ces passoires dans des cas particuliers ou quand le bailleur \"s'est engagé\" à réaliser des travaux."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Notre but est de les rénover pour qu'ils rentrent dans le marché légal où la loi impose de louer des logements en bon état énergique\" , avance Manuel Domergue.",
-          "Il appelle les candidats à la présidentielle à prendre \"l'engagement que plus personne ne dorme à la rue dans le prochain quinquennat\"."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Franceinfo",
-        "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/le-projet-de-loi-sur-le-logement-examine-a-l-assemblee-va-uniquement-dans-le-sens-des-bailleurs-denonce-la-fondation-pour-le-logement-des-defavorises_8284769.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-17T08:24:54.667195+00:00",
     "content_available": true
   }
 ]
