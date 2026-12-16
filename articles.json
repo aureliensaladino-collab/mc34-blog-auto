@@ -1,5 +1,340 @@
 [
   {
+    "id": "78914d37a61e6e85",
+    "title": "C'est presque une chambre en moins en seulement cinq ans",
+    "category": "Marché immobilier",
+    "date": "Tue, 15 Dec 2026 13:24:41 GMT",
+    "published": "Tue, 15 Dec 2026 13:24:41 GMT",
+    "excerpt": "Malgré le recul des prix de l'immobilier, la remontée des taux d'intérêt réduit la capacité d'emprunt des ménages. Selon les notaires, les Français peuvent s'offrir en moyenne 80 m² en 2026, contre 84 m² en 2021 et 90 m²",
+    "summary": "Malgré le recul des prix de l'immobilier, la remontée des taux d'intérêt réduit la capacité d'emprunt des ménages. Selon les notaires, les Français peuvent s'offrir en moyenne 80 m² en 2026, contre 84 m² en 2021 et 90 m²",
+    "description": "Malgré le recul des prix de l'immobilier, la remontée des taux d'intérêt réduit la capacité d'emprunt des ménages. Selon les notaires, les Français peuvent s'offrir en moyenne 80 m² en 2026, contre 84 m² en 2021 et 90 m²",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "BFM Immo",
+    "source_url": "https://www.bfmtv.com/immobilier/c-est-presque-une-chambre-en-moins-en-seulement-cinq-ans-les-francais-ont-perdu-8-m2-de-pouvoir-d-achat-immobilier-pour-les-maisons_AD-202612150513.html",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "En 2026, ce pouvoir d'achat immobilier s'établit en moyenne à 80 m², contre 84 m² en 2021.",
+          "Face à la nouvelle hausse des taux d'intérêt depuis le printemps, le pouvoir d'achat immobilier a reculé de 2% en 2026 sur un an, selon les chiffres qui s'arrêtent au 30 septembre."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "La baisse de la surface accessible à l'achat est surtout marquée pour les maisons existantes: -8 m² de pouvoir d'achat depuis 2021, soit près de l'équivalent d'une chambre.",
+          "Pour les appartements anciens, la surface envisageable évolue entre 54 m² et 58 m² depuis 2017."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "En 2026, ce pouvoir d'achat immobilier s'établit en moyenne à 80 m², contre 84 m² en 2021.",
+          "Face à la nouvelle hausse des taux d'intérêt depuis le printemps, le pouvoir d'achat immobilier a reculé de 2% en 2026 sur un an, selon les chiffres qui s'arrêtent au 30 septembre."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "La baisse de la surface accessible à l'achat est surtout marquée pour les maisons existantes: -8 m² de pouvoir d'achat depuis 2021, soit près de l'équivalent d'une chambre.",
+          "Pour les appartements anciens, la surface envisageable évolue entre 54 m² et 58 m² depuis 2017."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BFM Immo",
+        "url": "https://www.bfmtv.com/immobilier/c-est-presque-une-chambre-en-moins-en-seulement-cinq-ans-les-francais-ont-perdu-8-m2-de-pouvoir-d-achat-immobilier-pour-les-maisons_AD-202612150513.html"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-16T02:54:54.971897+00:00",
+    "content_available": true
+  },
+  {
+    "id": "8c4dc855400d0180",
+    "title": "Adoptée en mars 2007, la loi Dalo bute sur une pénurie de logements sociaux, alors que la…",
+    "category": "Marché immobilier",
+    "date": "Tue, 15 Dec 2026 15:53:33 +0100",
+    "published": "Tue, 15 Dec 2026 15:53:33 +0100",
+    "excerpt": "Il y a 20 ans jour pour jour, l'association Les Enfants de Don Quichotte installaient 200 tentes le long du canal Saint-Martin, à Paris, pour alerter sur le sort des sans-abri. La mobilisation aboutit le 5 mars 2007 au v",
+    "summary": "Il y a 20 ans jour pour jour, l'association Les Enfants de Don Quichotte installaient 200 tentes le long du canal Saint-Martin, à Paris, pour alerter sur le sort des sans-abri. La mobilisation aboutit le 5 mars 2007 au v",
+    "description": "Il y a 20 ans jour pour jour, l'association Les Enfants de Don Quichotte installaient 200 tentes le long du canal Saint-Martin, à Paris, pour alerter sur le sort des sans-abri. La mobilisation aboutit le 5 mars 2007 au v",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "Franceinfo",
+    "source_url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/adoptee-en-mars-2007-la-loi-dalo-bute-sur-une-penurie-de-logements-sociaux-alors-que-la-demande-s-envole_8329824.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Il y a 20 ans jour pour jour, l'association Les Enfants de Don Quichotte installaient 200 tentes le long du canal Saint-Martin, à Paris, pour alerter sur le sort des sans-abri.",
+          "La mobilisation aboutit le 5 mars 2007 au vote de la loi Dalo, qui crée un droit au logement opposable."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "À l'origine de l'opération, l'association Les Enfants de Don Quichotte, représentée par le très médiatisé Augustin Legrand.",
+          "Soutenue par des personnalités politiques, elle dénonce les conditions de vie des personnes à la rue, et réclame une réforme de l'hébergement d'urgence, entraînant l'adoption de la loi Dalo."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Il y a 20 ans jour pour jour, l'association Les Enfants de Don Quichotte installaient 200 tentes le long du canal Saint-Martin, à Paris, pour alerter sur le sort des sans-abri.",
+          "La mobilisation aboutit le 5 mars 2007 au vote de la loi Dalo, qui crée un droit au logement opposable."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "À l'origine de l'opération, l'association Les Enfants de Don Quichotte, représentée par le très médiatisé Augustin Legrand.",
+          "Soutenue par des personnalités politiques, elle dénonce les conditions de vie des personnes à la rue, et réclame une réforme de l'hébergement d'urgence, entraînant l'adoption de la loi Dalo."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Franceinfo",
+        "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/adoptee-en-mars-2007-la-loi-dalo-bute-sur-une-penurie-de-logements-sociaux-alors-que-la-demande-s-envole_8329824.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-16T02:54:54.995944+00:00",
+    "content_available": true
+  },
+  {
+    "id": "2c507a165e447854",
+    "title": "Pourquoi la taxe foncière va grimper en 2027",
+    "category": "Marché immobilier",
+    "date": "Tue, 15 Dec 2026 09:20:40 +0100",
+    "published": "Tue, 15 Dec 2026 09:20:40 +0100",
+    "excerpt": "Outre la hausse automatique d'environ 3% liée à l'inflation qui touchera l'ensemble des propriétaires, les mairies pourraient être tentées de majorer la taxe foncière.",
+    "summary": "Outre la hausse automatique d'environ 3% liée à l'inflation qui touchera l'ensemble des propriétaires, les mairies pourraient être tentées de majorer la taxe foncière.",
+    "description": "Outre la hausse automatique d'environ 3% liée à l'inflation qui touchera l'ensemble des propriétaires, les mairies pourraient être tentées de majorer la taxe foncière.",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "Franceinfo",
+    "source_url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/pourquoi-la-taxe-fonciere-va-grimper-en-2027_8307741.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Outre la hausse automatique d'environ 3% liée à l'inflation qui touchera l'ensemble des propriétaires, les mairies pourraient être tentées de majorer la taxe foncière.",
+          "Pour sauvegarder cet article, connectez-vous ou créez un compte franceinfo Mauvaise nouvelle pour les propriétaires, la taxe foncière va augmenter l'an prochain et de façon importante."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "La première raison de cette hausse, c'est l'inflation.",
+          "Chaque année, la taxe d'habitation est calculée sur la fameuse valeur locative, qui suit l'inflation."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Outre la hausse automatique d'environ 3% liée à l'inflation qui touchera l'ensemble des propriétaires, les mairies pourraient être tentées de majorer la taxe foncière.",
+          "Pour sauvegarder cet article, connectez-vous ou créez un compte franceinfo Mauvaise nouvelle pour les propriétaires, la taxe foncière va augmenter l'an prochain et de façon importante."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "La première raison de cette hausse, c'est l'inflation.",
+          "Chaque année, la taxe d'habitation est calculée sur la fameuse valeur locative, qui suit l'inflation."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Franceinfo",
+        "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/pourquoi-la-taxe-fonciere-va-grimper-en-2027_8307741.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-16T02:54:55.009287+00:00",
+    "content_available": true
+  },
+  {
+    "id": "f1b34beb5a08227a",
+    "title": "Le promoteur immobilier Nexity va supprimer 475 postes face à la crise de la construction",
+    "category": "Marché immobilier",
+    "date": "Tue, 15 Dec 2026 18:21:54 +0100",
+    "published": "Tue, 15 Dec 2026 18:21:54 +0100",
+    "excerpt": "Le groupe prévoit de recentrer \"l'activité de développement sur la marque forte Nexity et sur des projets sécurisés commercialement et à faible consommation de capitaux\".",
+    "summary": "Le groupe prévoit de recentrer \"l'activité de développement sur la marque forte Nexity et sur des projets sécurisés commercialement et à faible consommation de capitaux\".",
+    "description": "Le groupe prévoit de recentrer \"l'activité de développement sur la marque forte Nexity et sur des projets sécurisés commercialement et à faible consommation de capitaux\".",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "Franceinfo",
+    "source_url": "https://www.franceinfo.fr/economie/immobilier/le-promoteur-immobilier-nexity-va-supprimer-475-postes-face-a-la-crise-de-la-construction_8329320.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Le groupe prévoit de recentrer \"l'activité de développement sur la marque forte Nexity et sur des projets sécurisés commercialement et à faible consommation de capitaux\".",
+          "C'est le troisième plan de réduction du nombre de salariés en quatre ans pour Nexity."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Des licenciements seront ensuite effectués si les 475 départs volontaires ne sont pas atteints.",
+          "Cela se traduira par la disparition de la marque Edouard Denis après la livraison des programmes en cours."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Le groupe prévoit de recentrer \"l'activité de développement sur la marque forte Nexity et sur des projets sécurisés commercialement et à faible consommation de capitaux\".",
+          "C'est le troisième plan de réduction du nombre de salariés en quatre ans pour Nexity."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Des licenciements seront ensuite effectués si les 475 départs volontaires ne sont pas atteints.",
+          "Cela se traduira par la disparition de la marque Edouard Denis après la livraison des programmes en cours."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Franceinfo",
+        "url": "https://www.franceinfo.fr/economie/immobilier/le-promoteur-immobilier-nexity-va-supprimer-475-postes-face-a-la-crise-de-la-construction_8329320.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-16T02:54:55.036780+00:00",
+    "content_available": true
+  },
+  {
+    "id": "dfcc78ea751be83a",
+    "title": "Les ventes immobilières freinées par la hausse des taux d'intérêt en 2026, selon les…",
+    "category": "Marché immobilier",
+    "date": "Tue, 15 Dec 2026 09:21:06 +0100",
+    "published": "Tue, 15 Dec 2026 09:21:06 +0100",
+    "excerpt": "Les prix reculent légèrement dans l'ancien et le marché de l'immobiliser tourne au ralenti, pointe l'organisme mardi dans son bilan annuel.",
+    "summary": "Les prix reculent légèrement dans l'ancien et le marché de l'immobiliser tourne au ralenti, pointe l'organisme mardi dans son bilan annuel.",
+    "description": "Les prix reculent légèrement dans l'ancien et le marché de l'immobiliser tourne au ralenti, pointe l'organisme mardi dans son bilan annuel.",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "Franceinfo",
+    "source_url": "https://www.franceinfo.fr/economie/immobilier/les-ventes-immobilieres-freinees-par-la-hausse-des-taux-d-interet-en-2026-selon-les-notaires-de-france_8329926.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Les prix reculent légèrement dans l'ancien et le marché de l'immobiliser tourne au ralenti, pointe l'organisme mardi dans son bilan annuel.",
+          "Entre septembre 2025 et septembre 2026, les ventes de logements anciens (maisons et appartements) ont progressé de 3,2%, contre 11% sur la même période l'année précédente."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Le marché totalise ainsi 956 000 transactions.",
+          "Cette progression confirme le ralentissement de la reprise observée en 2025."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Les prix reculent légèrement dans l'ancien et le marché de l'immobiliser tourne au ralenti, pointe l'organisme mardi dans son bilan annuel.",
+          "Entre septembre 2025 et septembre 2026, les ventes de logements anciens (maisons et appartements) ont progressé de 3,2%, contre 11% sur la même période l'année précédente."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Le marché totalise ainsi 956 000 transactions.",
+          "Cette progression confirme le ralentissement de la reprise observée en 2025."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Franceinfo",
+        "url": "https://www.franceinfo.fr/economie/immobilier/les-ventes-immobilieres-freinees-par-la-hausse-des-taux-d-interet-en-2026-selon-les-notaires-de-france_8329926.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-16T02:54:55.061788+00:00",
+    "content_available": true
+  },
+  {
     "id": "0a4391ec8a35e513",
     "title": "Hausse de la taxe foncière en 2027",
     "category": "Marché immobilier",
@@ -3583,340 +3918,5 @@
     "status": "published",
     "created_at": "2026-11-20T08:23:50.210337+00:00",
     "content_available": false
-  },
-  {
-    "id": "28301c1627a7983c",
-    "title": "\"Une catastrophe pour les locataires\"",
-    "category": "Marché immobilier",
-    "date": "Wed, 18 Nov 2026 06:00:23 GMT",
-    "published": "Wed, 18 Nov 2026 06:00:23 GMT",
-    "excerpt": "À l'initiative du Rassemblement national, les députés ont adopté un amendement qui supprime l'interdiction progressive de mise en location de logements fondée sur le diagnostic de performance énergétique (DPE), suscitant",
-    "summary": "À l'initiative du Rassemblement national, les députés ont adopté un amendement qui supprime l'interdiction progressive de mise en location de logements fondée sur le diagnostic de performance énergétique (DPE), suscitant",
-    "description": "À l'initiative du Rassemblement national, les députés ont adopté un amendement qui supprime l'interdiction progressive de mise en location de logements fondée sur le diagnostic de performance énergétique (DPE), suscitant",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "source_name": "BFM Immo",
-    "source_url": "https://www.bfmtv.com/immobilier/une-catastrophe-pour-les-locataires-un-amendement-du-rassemblement-national-supprime-les-interdictions-de-louer-des-passoires-thermiques_AD-202611180187.html",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Les passoires thermiques bientôt de retour sur le marché de la location?",
-          "Ou si ces travaux se révèlent impossibles en raison de certaines contraintes techniques ou juridiques."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Mais les députés sont allés plus loin en adoptant un amendement du RN proposant de supprimer purement et simplement les interdictions de location.",
-          "Il n'a pas évoqué à ce stade une éventuelle seconde délibération, réclamée par certains après ce vote serré."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Les passoires thermiques bientôt de retour sur le marché de la location?",
-          "Ou si ces travaux se révèlent impossibles en raison de certaines contraintes techniques ou juridiques."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Mais les députés sont allés plus loin en adoptant un amendement du RN proposant de supprimer purement et simplement les interdictions de location.",
-          "Il n'a pas évoqué à ce stade une éventuelle seconde délibération, réclamée par certains après ce vote serré."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "BFM Immo",
-        "url": "https://www.bfmtv.com/immobilier/une-catastrophe-pour-les-locataires-un-amendement-du-rassemblement-national-supprime-les-interdictions-de-louer-des-passoires-thermiques_AD-202611180187.html"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-20T08:23:50.227509+00:00",
-    "content_available": true
-  },
-  {
-    "id": "636efd01a2c2a6fa",
-    "title": "Réserver les HLM aux Français ? Cécile Duflot, ancienne ministre du Logement, s’insurge…",
-    "category": "Marché immobilier",
-    "date": "Wed, 18 Nov 2026 10:49:46 +0100",
-    "published": "Wed, 18 Nov 2026 10:49:46 +0100",
-    "excerpt": "« L'extrême droite agite le chiffon des étrangers pour ne pas s'attaquer à la réalité du problème du logement en France », selon Cécile Duflot directrice générale d'Oxfam France et ancienne ministre du logement, invitée ",
-    "summary": "« L'extrême droite agite le chiffon des étrangers pour ne pas s'attaquer à la réalité du problème du logement en France », selon Cécile Duflot directrice générale d'Oxfam France et ancienne ministre du logement, invitée ",
-    "description": "« L'extrême droite agite le chiffon des étrangers pour ne pas s'attaquer à la réalité du problème du logement en France », selon Cécile Duflot directrice générale d'Oxfam France et ancienne ministre du logement, invitée ",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "source_name": "Franceinfo",
-    "source_url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/reserver-les-hlm-aux-francais-cecile-duflot-face-a-un-depute-rn_8287040.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Vous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google.",
-          "France Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"L’actu à 18h30\" et elle est susceptible d'être personnalisée."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants.",
-          "En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Vous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google.",
-          "France Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"L’actu à 18h30\" et elle est susceptible d'être personnalisée."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants.",
-          "En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Franceinfo",
-        "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/reserver-les-hlm-aux-francais-cecile-duflot-face-a-un-depute-rn_8287040.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-19T08:27:55.092736+00:00",
-    "content_available": true
-  },
-  {
-    "id": "80f04b28fbcf9dbf",
-    "title": "\"On souhaite sortir de ce carcan de contraintes qui ne fonctionne pas\"",
-    "category": "Marché immobilier",
-    "date": "Tue, 17 Nov 2026 18:48:00 +0100",
-    "published": "Tue, 17 Nov 2026 18:48:00 +0100",
-    "excerpt": "Le Rassemblement national souhaite supprimer les obligations liées au diagnostic de performance énergétique (DPE) pour les propriétaires bailleurs. Invité de franceinfo, Frédéric Falcon, député RN de l'Aude chargé des qu",
-    "summary": "Le Rassemblement national souhaite supprimer les obligations liées au diagnostic de performance énergétique (DPE) pour les propriétaires bailleurs. Invité de franceinfo, Frédéric Falcon, député RN de l'Aude chargé des qu",
-    "description": "Le Rassemblement national souhaite supprimer les obligations liées au diagnostic de performance énergétique (DPE) pour les propriétaires bailleurs. Invité de franceinfo, Frédéric Falcon, député RN de l'Aude chargé des qu",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "source_name": "Franceinfo",
-    "source_url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/on-souhaite-sortir-de-ce-carcan-de-contraintes-qui-ne-fonctionne-pas-le-rn-veut-revenir-a-un-dpe-purement-informatif_8265083.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Le Rassemblement national souhaite supprimer les obligations liées au diagnostic de performance énergétique (DPE) pour les propriétaires bailleurs.",
-          "Une mesure que le député juge responsable d'un \"énorme désordre sur le marché locatif\"."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Il évoque notamment une baisse de 50% des offres locatives en trois ou quatre ans, particulièrement à Paris.",
-          "Selon lui, les résultats varient en fonction des méthodes de calcul et des changements réglementaires."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Le Rassemblement national souhaite supprimer les obligations liées au diagnostic de performance énergétique (DPE) pour les propriétaires bailleurs.",
-          "Une mesure que le député juge responsable d'un \"énorme désordre sur le marché locatif\"."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Il évoque notamment une baisse de 50% des offres locatives en trois ou quatre ans, particulièrement à Paris.",
-          "Selon lui, les résultats varient en fonction des méthodes de calcul et des changements réglementaires."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Franceinfo",
-        "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/on-souhaite-sortir-de-ce-carcan-de-contraintes-qui-ne-fonctionne-pas-le-rn-veut-revenir-a-un-dpe-purement-informatif_8265083.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-19T08:27:55.120840+00:00",
-    "content_available": true
-  },
-  {
-    "id": "0d62cf94d1459322",
-    "title": "\"On va avoir 20 mètres carrés de plus\"",
-    "category": "Marché immobilier",
-    "date": "Tue, 17 Nov 2026 23:41:55 +0100",
-    "published": "Tue, 17 Nov 2026 23:41:55 +0100",
-    "excerpt": "Parmi les attentes des classes moyennes, pouvoir acheter son logement figure en haut de la liste. Pour des couples, même avec deux salaires, les centres-villes restent inaccessibles. Entre les prix des biens et le coût d",
-    "summary": "Parmi les attentes des classes moyennes, pouvoir acheter son logement figure en haut de la liste. Pour des couples, même avec deux salaires, les centres-villes restent inaccessibles. Entre les prix des biens et le coût d",
-    "description": "Parmi les attentes des classes moyennes, pouvoir acheter son logement figure en haut de la liste. Pour des couples, même avec deux salaires, les centres-villes restent inaccessibles. Entre les prix des biens et le coût d",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "source_name": "Franceinfo",
-    "source_url": "https://www.franceinfo.fr/economie/pouvoir-achat/on-va-avoir-20-metres-carres-de-plus-ces-couples-de-classe-moyenne-qui-quittent-les-centres-villes-pour-payer-leur-logement-moins-cher_8287217.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Pour sauvegarder cet article, connectez-vous ou créez un compte franceinfo Parmi les attentes des classes moyennes, pouvoir acheter son logement figure en haut de la liste.",
-          "Pour des couples, même avec deux salaires, les centres-villes restent inaccessibles."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Entre les prix des biens et le coût du crédit, il faut revoir ses projets, et parfois partir plus loin pour devenir propriétaire.",
-          "Ce texte correspond à une partie de la retranscription du reportage ci-dessus."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Pour sauvegarder cet article, connectez-vous ou créez un compte franceinfo Parmi les attentes des classes moyennes, pouvoir acheter son logement figure en haut de la liste.",
-          "Pour des couples, même avec deux salaires, les centres-villes restent inaccessibles."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Entre les prix des biens et le coût du crédit, il faut revoir ses projets, et parfois partir plus loin pour devenir propriétaire.",
-          "Ce texte correspond à une partie de la retranscription du reportage ci-dessus."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Franceinfo",
-        "url": "https://www.franceinfo.fr/economie/pouvoir-achat/on-va-avoir-20-metres-carres-de-plus-ces-couples-de-classe-moyenne-qui-quittent-les-centres-villes-pour-payer-leur-logement-moins-cher_8287217.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-18T08:23:18.540450+00:00",
-    "content_available": true
-  },
-  {
-    "id": "570a3b4f825859ae",
-    "title": "Audrey Corneille, AC Immobilier “Patrimoine & Propriétés”",
-    "category": "Marché immobilier",
-    "date": "Tue, 17 Nov 2026 08:43:00 GMT",
-    "published": "Tue, 17 Nov 2026 08:43:00 GMT",
-    "excerpt": "Marché locatif sous tension, stock de biens difficile à reconstituer, arrivée de la vente en l'état futur d'achèvement : Audrey Corneille, fondatrice d'AC Immobilier “Patrimoine & Propriétés”, dresse le portrait d'un mar",
-    "summary": "Marché locatif sous tension, stock de biens difficile à reconstituer, arrivée de la vente en l'état futur d'achèvement : Audrey Corneille, fondatrice d'AC Immobilier “Patrimoine & Propriétés”, dresse le portrait d'un mar",
-    "description": "Marché locatif sous tension, stock de biens difficile à reconstituer, arrivée de la vente en l'état futur d'achèvement : Audrey Corneille, fondatrice d'AC Immobilier “Patrimoine & Propriétés”, dresse le portrait d'un mar",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "source_name": "BFM Immo",
-    "source_url": "https://www.bfmtv.com/immobilier/services/audrey-corneille-ac-immobilier-patrimoine-proprietes-la-pierre-face-a-l-incertitude-economique_AB-202611170061.html",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Le marché locatif, lui, est décrit comme extrêmement tendu : les biens disponibles trouvent preneur en quelques heures ou quelques jours.",
-          "Sans impact immédiat, les Jeux olympiques 2030 et la future ligne à grande vitesse Lyon-Turin sont également identifiés comme des relais de croissance à moyen terme."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Pour joindre AC Immobilier “Patrimoine & Propriétés”, contactez Audrey Corneille par mail ou via son site internet .",
-          "Ce contenu a été réalisé en partenariat avec AC Immobilier."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Le marché locatif, lui, est décrit comme extrêmement tendu : les biens disponibles trouvent preneur en quelques heures ou quelques jours.",
-          "Sans impact immédiat, les Jeux olympiques 2030 et la future ligne à grande vitesse Lyon-Turin sont également identifiés comme des relais de croissance à moyen terme."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Pour joindre AC Immobilier “Patrimoine & Propriétés”, contactez Audrey Corneille par mail ou via son site internet .",
-          "Ce contenu a été réalisé en partenariat avec AC Immobilier."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "BFM Immo",
-        "url": "https://www.bfmtv.com/immobilier/services/audrey-corneille-ac-immobilier-patrimoine-proprietes-la-pierre-face-a-l-incertitude-economique_AB-202611170061.html"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-18T08:23:18.568626+00:00",
-    "content_available": true
   }
 ]
