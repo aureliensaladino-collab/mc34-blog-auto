@@ -1,5 +1,139 @@
 [
   {
+    "id": "4ccdcc6bd0667dce",
+    "title": "Au moins deux pièces de trop",
+    "category": "Marché immobilier",
+    "date": "Thu, 17 Dec 2026 05:33:21 GMT",
+    "published": "Thu, 17 Dec 2026 05:33:21 GMT",
+    "excerpt": "Une étude de l'Institut Paris Région révèle ce jeudi que 26% des ménages d'Île-de-France vivent dans des logements qui comptent au moins deux pièces de plus que nécessaire. Un taux bien inférieur à celui observé à l'éche",
+    "summary": "Une étude de l'Institut Paris Région révèle ce jeudi que 26% des ménages d'Île-de-France vivent dans des logements qui comptent au moins deux pièces de plus que nécessaire. Un taux bien inférieur à celui observé à l'éche",
+    "description": "Une étude de l'Institut Paris Région révèle ce jeudi que 26% des ménages d'Île-de-France vivent dans des logements qui comptent au moins deux pièces de plus que nécessaire. Un taux bien inférieur à celui observé à l'éche",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "BFM Immo",
+    "source_url": "https://www.bfmtv.com/immobilier/au-moins-deux-pieces-de-trop-26-des-logements-d-ile-de-france-sont-trop-grands-par-rapport-aux-besoins-reels-le-taux-grimpe-a-45-a-l-echelle-nationale_AD-202612170075.html",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Une partie de l'Île-de-France vit au large, mais bien moins que le reste de la population.",
+          "Ces ménages qui vivent \"au large\" représentent 3,1 millions de personnes, sur les 12,2 millions d'habitants de la région."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Une proportion bien inférieure à la valeur nationale, qui grimpe à 45% .",
+          "Selon l'étude, les propriétaires de maisons \"présentent un profil plus familial que les ménages sous-occupés dans leur ensemble\"."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Une partie de l'Île-de-France vit au large, mais bien moins que le reste de la population.",
+          "Ces ménages qui vivent \"au large\" représentent 3,1 millions de personnes, sur les 12,2 millions d'habitants de la région."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Une proportion bien inférieure à la valeur nationale, qui grimpe à 45% .",
+          "Selon l'étude, les propriétaires de maisons \"présentent un profil plus familial que les ménages sous-occupés dans leur ensemble\"."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BFM Immo",
+        "url": "https://www.bfmtv.com/immobilier/au-moins-deux-pieces-de-trop-26-des-logements-d-ile-de-france-sont-trop-grands-par-rapport-aux-besoins-reels-le-taux-grimpe-a-45-a-l-echelle-nationale_AD-202612170075.html"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-17T14:15:49.458740+00:00",
+    "content_available": true
+  },
+  {
+    "id": "0491070c45a525c5",
+    "title": "Il assouplit l'interdiction de louer les passoires énergétiques",
+    "category": "Marché immobilier",
+    "date": "Wed, 16 Dec 2026 18:34:45 GMT",
+    "published": "Wed, 16 Dec 2026 18:34:45 GMT",
+    "excerpt": "La mesure sur l'assouplissement des locations des passoires thermiques a suscité ce mercredi une passe d'armes entre La France insoumise et le Parti socialiste à l'Assemblée nationale.",
+    "summary": "La mesure sur l'assouplissement des locations des passoires thermiques a suscité ce mercredi une passe d'armes entre La France insoumise et le Parti socialiste à l'Assemblée nationale.",
+    "description": "La mesure sur l'assouplissement des locations des passoires thermiques a suscité ce mercredi une passe d'armes entre La France insoumise et le Parti socialiste à l'Assemblée nationale.",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "BFM Immo",
+    "source_url": "https://www.bfmtv.com/immobilier/il-assouplit-l-interdiction-de-louer-les-passoires-energetiques-le-projet-de-loi-sur-le-logement-adopte-par-l-assemblee-nationale_AD-202612160749.html",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Le projet de loi renonce à accorder aux maires un droit de veto sur l'attribution des logements sociaux.",
+          "La loi Climat et résilience de 2021 interdit depuis janvier 2025 la mise en location des logements classés G au diagnostic de performance énergétique (DPE)."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Cette interdiction doit s'étendre aux logements classés F en 2028 et E en 2034.",
+          "L'article adopté mercredi permet d'y déroger pour une durée maximale de trois ans pour les travaux individuels et de cinq ans pour les travaux engagés par une copropriété."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Le projet de loi renonce à accorder aux maires un droit de veto sur l'attribution des logements sociaux.",
+          "La loi Climat et résilience de 2021 interdit depuis janvier 2025 la mise en location des logements classés G au diagnostic de performance énergétique (DPE)."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Cette interdiction doit s'étendre aux logements classés F en 2028 et E en 2034.",
+          "L'article adopté mercredi permet d'y déroger pour une durée maximale de trois ans pour les travaux individuels et de cinq ans pour les travaux engagés par une copropriété."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BFM Immo",
+        "url": "https://www.bfmtv.com/immobilier/il-assouplit-l-interdiction-de-louer-les-passoires-energetiques-le-projet-de-loi-sur-le-logement-adopte-par-l-assemblee-nationale_AD-202612160749.html"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-17T14:15:49.481459+00:00",
+    "content_available": true
+  },
+  {
     "id": "8a6ff08635d399e9",
     "title": "Les propriétaires ne sont pas prêts psychologiquement à vendre moins cher qu'ils ont acheté",
     "category": "Marché immobilier",
@@ -3797,140 +3931,6 @@
     ],
     "status": "published",
     "created_at": "2026-11-21T08:16:32.003608+00:00",
-    "content_available": true
-  },
-  {
-    "id": "fbc209241121cb3f",
-    "title": "Encadrement des loyers: est-ce que ça fonctionne ?",
-    "category": "Marché immobilier",
-    "date": "Fri, 20 Nov 2026 16:15:13 +0100",
-    "published": "Fri, 20 Nov 2026 16:15:13 +0100",
-    "excerpt": "L’Assemblée nationale vient de prolonger l’encadrement des loyers pour deux ans. Expérimenté depuis 2018 dans environ 70 villes, ce dispositif est critiqué par la Cour des comptes et certains professionnels de l’immobili",
-    "summary": "L’Assemblée nationale vient de prolonger l’encadrement des loyers pour deux ans. Expérimenté depuis 2018 dans environ 70 villes, ce dispositif est critiqué par la Cour des comptes et certains professionnels de l’immobili",
-    "description": "L’Assemblée nationale vient de prolonger l’encadrement des loyers pour deux ans. Expérimenté depuis 2018 dans environ 70 villes, ce dispositif est critiqué par la Cour des comptes et certains professionnels de l’immobili",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "source_name": "Franceinfo",
-    "source_url": "https://www.franceinfo.fr/economie/encadrement-des-loyers-est-ce-que-ca-fonctionne_8292497.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "L’Assemblée nationale vient de prolonger l’encadrement des loyers pour deux ans.",
-          "Expérimenté depuis 2018 dans environ 70 villes, ce dispositif est critiqué par la Cour des comptes et certains professionnels de l’immobilier."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Vous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google.",
-          "Votre projet de rénovation énergétique est contrarié par les architectes des bâtiments de France ?"
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "L’Assemblée nationale vient de prolonger l’encadrement des loyers pour deux ans.",
-          "Expérimenté depuis 2018 dans environ 70 villes, ce dispositif est critiqué par la Cour des comptes et certains professionnels de l’immobilier."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Vous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google.",
-          "Votre projet de rénovation énergétique est contrarié par les architectes des bâtiments de France ?"
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Franceinfo",
-        "url": "https://www.franceinfo.fr/economie/encadrement-des-loyers-est-ce-que-ca-fonctionne_8292497.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-21T08:16:32.015166+00:00",
-    "content_available": true
-  },
-  {
-    "id": "531fdc8b1bcdca84",
-    "title": "\"Le logement est l'ennemi principal du pouvoir d'achat\"",
-    "category": "Marché immobilier",
-    "date": "Thu, 19 Nov 2026 17:25:59 GMT",
-    "published": "Thu, 19 Nov 2026 17:25:59 GMT",
-    "excerpt": "Édouard Philippe veut \"mettre en pause\", pendant 5 ans, l'interdiction des passoires thermiques E, F et G. Il a également dévoilé ses autres propositions pour le logement : alléger les impôts pour les propriétaires baill",
-    "summary": "Édouard Philippe veut \"mettre en pause\", pendant 5 ans, l'interdiction des passoires thermiques E, F et G. Il a également dévoilé ses autres propositions pour le logement : alléger les impôts pour les propriétaires baill",
-    "description": "Édouard Philippe veut \"mettre en pause\", pendant 5 ans, l'interdiction des passoires thermiques E, F et G. Il a également dévoilé ses autres propositions pour le logement : alléger les impôts pour les propriétaires baill",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "source_name": "BFM Immo",
-    "source_url": "https://www.bfmtv.com/immobilier/le-logement-est-l-ennemi-principal-du-pouvoir-d-achat-edouard-philippe-veut-mettre-en-pause-les-interdictions-de-louer-les-passoires-thermiques_AN-202611190830.html",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Le débat sur l'interdiction de louer des \"passoires énergétiques\" classées E, F et G s'est emparé de la campagne à l'élection présidentielle.",
-          "Concrètement, ces biens, considérés comme mal isolés et très généralement chauffés au gaz ou au fioul, sont progressivement retirés du marché de la location de longue durée."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Désormais, c'est au tour du candidat Horizons à l'élection présidentielle, Édouard Philippe, de revenir sur ces interdictions .",
-          "Il souhaite ainsi accorder un délai de location supplémentaire de 3 ans pour les maisons individuelles et de 5 ans pour les appartements en copropriété."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Le débat sur l'interdiction de louer des \"passoires énergétiques\" classées E, F et G s'est emparé de la campagne à l'élection présidentielle.",
-          "Concrètement, ces biens, considérés comme mal isolés et très généralement chauffés au gaz ou au fioul, sont progressivement retirés du marché de la location de longue durée."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Désormais, c'est au tour du candidat Horizons à l'élection présidentielle, Édouard Philippe, de revenir sur ces interdictions .",
-          "Il souhaite ainsi accorder un délai de location supplémentaire de 3 ans pour les maisons individuelles et de 5 ans pour les appartements en copropriété."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "BFM Immo",
-        "url": "https://www.bfmtv.com/immobilier/le-logement-est-l-ennemi-principal-du-pouvoir-d-achat-edouard-philippe-veut-mettre-en-pause-les-interdictions-de-louer-les-passoires-thermiques_AN-202611190830.html"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-20T08:23:50.142799+00:00",
     "content_available": true
   }
 ]
