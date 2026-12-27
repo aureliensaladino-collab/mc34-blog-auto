@@ -1,5 +1,72 @@
 [
   {
+    "id": "b476c98f62ed7499",
+    "title": "Immobilier : Quel bilan pour l’année 2026 et quelles perspectives ?",
+    "category": "Marché immobilier",
+    "date": "Sat, 26 Dec 2026 17:00:03 +0100",
+    "published": "Sat, 26 Dec 2026 17:00:03 +0100",
+    "excerpt": "Evolution des transactions, des prix, des conditions de crédit… Coup de projecteur sur l'activité immobilière et les projections pour 2027.",
+    "summary": "Evolution des transactions, des prix, des conditions de crédit… Coup de projecteur sur l'activité immobilière et les projections pour 2027.",
+    "description": "Evolution des transactions, des prix, des conditions de crédit… Coup de projecteur sur l'activité immobilière et les projections pour 2027.",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "Franceinfo",
+    "source_url": "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-quel-bilan-pour-l-annee-2026-et-quelles-perspectives_8340188.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Evolution des transactions, des prix, des conditions de crédit… Coup de projecteur sur l'activité immobilière et les projections pour 2027.",
+          "Tout d'abord, en ce qui concerne les prêts immobiliers, les taux d’intérêt ont progressivement augmenté pour atteindre les 3,5% puis les 4% en moyenne sur une durée de 25 ans."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "C’est ce qui a constitué un coup de frein à la fois psychologique et économique.",
+          "Avec l’inflation, la baisse du pouvoir d’achat, les conditions de crédit se sont dégradées."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Evolution des transactions, des prix, des conditions de crédit… Coup de projecteur sur l'activité immobilière et les projections pour 2027.",
+          "Tout d'abord, en ce qui concerne les prêts immobiliers, les taux d’intérêt ont progressivement augmenté pour atteindre les 3,5% puis les 4% en moyenne sur une durée de 25 ans."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "C’est ce qui a constitué un coup de frein à la fois psychologique et économique.",
+          "Avec l’inflation, la baisse du pouvoir d’achat, les conditions de crédit se sont dégradées."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Franceinfo",
+        "url": "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-quel-bilan-pour-l-annee-2026-et-quelles-perspectives_8340188.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-27T14:28:20.056060+00:00",
+    "content_available": true
+  },
+  {
     "id": "8250253b22383cd6",
     "title": "Lyon instaure une taxe jusqu’à 60% pour remettre les logements vacants sur le marché",
     "category": "Marché immobilier",
@@ -3880,73 +3947,6 @@
     ],
     "status": "published",
     "created_at": "2026-11-24T08:32:39.197316+00:00",
-    "content_available": true
-  },
-  {
-    "id": "0e26954b56083c86",
-    "title": "\"Aujourd'hui, des personnes sans logement, on en voit tous les jours\"",
-    "category": "Marché immobilier",
-    "date": "Sun, 22 Nov 2026 22:42:46 +0100",
-    "published": "Sun, 22 Nov 2026 22:42:46 +0100",
-    "excerpt": "Comment relancer la construction et l’accès aux biens dans une période de crise du pouvoir d’achat ? Un projet de loi du gouvernement sera en débat à l’Assemblée mardi 24 novembre, dans le but de remettre sur le marché 7",
-    "summary": "Comment relancer la construction et l’accès aux biens dans une période de crise du pouvoir d’achat ? Un projet de loi du gouvernement sera en débat à l’Assemblée mardi 24 novembre, dans le but de remettre sur le marché 7",
-    "description": "Comment relancer la construction et l’accès aux biens dans une période de crise du pouvoir d’achat ? Un projet de loi du gouvernement sera en débat à l’Assemblée mardi 24 novembre, dans le but de remettre sur le marché 7",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "source_name": "Franceinfo",
-    "source_url": "https://www.franceinfo.fr/economie/immobilier/aujourd-hui-des-personnes-sans-logement-on-en-voit-tous-les-jours-quand-trouver-une-location-devient-un-parcours-du-combattant_8295185.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Pour sauvegarder cet article, connectez-vous ou créez un compte franceinfo Comment relancer la construction et l’accès aux biens dans une période de crise du pouvoir d’achat ?",
-          "Un projet de loi du gouvernement sera en débat à l’Assemblée mardi 24 novembre, dans le but de remettre sur le marché 700 000 logements et les rendre disponibles à la location d’ici 2028."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Rencontre, ce dimanche, avec les Français à Caen.",
-          "Ce texte correspond à une partie de la retranscription du reportage ci-dessus."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Pour sauvegarder cet article, connectez-vous ou créez un compte franceinfo Comment relancer la construction et l’accès aux biens dans une période de crise du pouvoir d’achat ?",
-          "Un projet de loi du gouvernement sera en débat à l’Assemblée mardi 24 novembre, dans le but de remettre sur le marché 700 000 logements et les rendre disponibles à la location d’ici 2028."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Rencontre, ce dimanche, avec les Français à Caen.",
-          "Ce texte correspond à une partie de la retranscription du reportage ci-dessus."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Franceinfo",
-        "url": "https://www.franceinfo.fr/economie/immobilier/aujourd-hui-des-personnes-sans-logement-on-en-voit-tous-les-jours-quand-trouver-une-location-devient-un-parcours-du-combattant_8295185.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-23T08:41:17.718566+00:00",
     "content_available": true
   }
 ]
