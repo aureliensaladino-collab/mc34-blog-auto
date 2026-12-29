@@ -1,5 +1,139 @@
 [
   {
+    "id": "e8f91c0c818b85c9",
+    "title": "Les locataires qui ne parviennent plus à payer leur loyer pourront toujours bénéficier…",
+    "category": "Marché immobilier",
+    "date": "Tue, 29 Dec 2026 10:46:37 GMT",
+    "published": "Tue, 29 Dec 2026 10:46:37 GMT",
+    "excerpt": "Le mode de calcul des impayés de loyer auprès de l'administration change à partir du 1er janvier en France. Alors qu'il s'enclenchait à partir de deux mois de loyer impayés, le seuil passera à 450 euros, ou bien pour tou",
+    "summary": "Le mode de calcul des impayés de loyer auprès de l'administration change à partir du 1er janvier en France. Alors qu'il s'enclenchait à partir de deux mois de loyer impayés, le seuil passera à 450 euros, ou bien pour tou",
+    "description": "Le mode de calcul des impayés de loyer auprès de l'administration change à partir du 1er janvier en France. Alors qu'il s'enclenchait à partir de deux mois de loyer impayés, le seuil passera à 450 euros, ou bien pour tou",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "BFM Immo",
+    "source_url": "https://www.bfmtv.com/immobilier/location/les-locataires-qui-ne-parviennent-plus-a-payer-leur-loyer-pourront-toujours-beneficier-d-aides-au-logement-qu-est-ce-qui-change-au-1er-janvier-pour-les-impayes_AN-202612290243.html",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Mais aussi permettre aux bénéficiaires de continuer à toucher des aides au logement (APL, ALF, ALS) et ainsi ne pas alourdir trop rapidement leur endettement.",
+          "Mais il existe une procédure spécifique pour les bénéficiaires d'aides au logement de la Caisse d'allocations familiales ou de la Mutualité sociale agricole."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Jusqu'alors, les bailleurs pouvaient enclencher une procédure auprès de l'administration pour impayé à partir de deux mois sans versement du loyer, après déduction des aides.",
+          "Par exemple, pour un loyer de 500 euros par mois, dont 200 euros d'aides, le seuil d'enclenchement était fixé à 600 euros (deux mois de loyer, moins les deux mois d'aides)."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Mais aussi permettre aux bénéficiaires de continuer à toucher des aides au logement (APL, ALF, ALS) et ainsi ne pas alourdir trop rapidement leur endettement.",
+          "Mais il existe une procédure spécifique pour les bénéficiaires d'aides au logement de la Caisse d'allocations familiales ou de la Mutualité sociale agricole."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Jusqu'alors, les bailleurs pouvaient enclencher une procédure auprès de l'administration pour impayé à partir de deux mois sans versement du loyer, après déduction des aides.",
+          "Par exemple, pour un loyer de 500 euros par mois, dont 200 euros d'aides, le seuil d'enclenchement était fixé à 600 euros (deux mois de loyer, moins les deux mois d'aides)."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BFM Immo",
+        "url": "https://www.bfmtv.com/immobilier/location/les-locataires-qui-ne-parviennent-plus-a-payer-leur-loyer-pourront-toujours-beneficier-d-aides-au-logement-qu-est-ce-qui-change-au-1er-janvier-pour-les-impayes_AN-202612290243.html"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-29T15:44:22.642543+00:00",
+    "content_available": true
+  },
+  {
+    "id": "7cbaf75286bf3196",
+    "title": "Près d'un tiers des logements aura un DPE C",
+    "category": "Marché immobilier",
+    "date": "Tue, 29 Dec 2026 05:13:00 GMT",
+    "published": "Tue, 29 Dec 2026 05:13:00 GMT",
+    "excerpt": "La classe énergétique de votre logement chauffé à l'électricité pourrait automatiquement augmenter à partir du 1er janvier. L'État va en effet abaisser le coefficient d'énergie primaire de l'électricité afin de moins pén",
+    "summary": "La classe énergétique de votre logement chauffé à l'électricité pourrait automatiquement augmenter à partir du 1er janvier. L'État va en effet abaisser le coefficient d'énergie primaire de l'électricité afin de moins pén",
+    "description": "La classe énergétique de votre logement chauffé à l'électricité pourrait automatiquement augmenter à partir du 1er janvier. L'État va en effet abaisser le coefficient d'énergie primaire de l'électricité afin de moins pén",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
+    "source_name": "BFM Immo",
+    "source_url": "https://www.bfmtv.com/immobilier/renovation-travaux/pres-d-un-tiers-des-logements-aura-un-dpe-c-au-1er-janvier-300-000-logements-sortiront-du-statut-de-passoire-thermique-en-raison-d-un-changement-du-mode-de-calcul_AV-202612290025.html",
+    "sections": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Si votre logement est chauffé à l'électricité, il pourrait à nouveau gagner \"comme par magie\" une classe énergétique à partir de ce 1er janvier 2027.",
+          "À partir du 1er janvier 2027, il sera de 1,7, contre encore 1,0 pour le gaz."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Soit un gap d'encore 0,7 point, qui devrait toutefois permettre de revaloriser des centaines de milliers de logements sur le DPE selon le ministère du Logement.",
+          "L'an dernier, cette première bascule avait déjà fait sortir 700.000 logements des classes F et G du DPE, c'est-à-dire classés en \"indécence énergétique\"."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "content": [
+      {
+        "title": "Les faits à retenir",
+        "paragraphs": [
+          "Si votre logement est chauffé à l'électricité, il pourrait à nouveau gagner \"comme par magie\" une classe énergétique à partir de ce 1er janvier 2027.",
+          "À partir du 1er janvier 2027, il sera de 1,7, contre encore 1,0 pour le gaz."
+        ]
+      },
+      {
+        "title": "Les précisions apportées par la source",
+        "paragraphs": [
+          "Soit un gap d'encore 0,7 point, qui devrait toutefois permettre de revaloriser des centaines de milliers de logements sur le DPE selon le ministère du Logement.",
+          "L'an dernier, cette première bascule avait déjà fait sortir 700.000 logements des classes F et G du DPE, c'est-à-dire classés en \"indécence énergétique\"."
+        ]
+      },
+      {
+        "title": "À vérifier avant de prendre une décision",
+        "paragraphs": [
+          "Comparer les informations avec les données du marché immobilier local."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BFM Immo",
+        "url": "https://www.bfmtv.com/immobilier/renovation-travaux/pres-d-un-tiers-des-logements-aura-un-dpe-c-au-1er-janvier-300-000-logements-sortiront-du-statut-de-passoire-thermique-en-raison-d-un-changement-du-mode-de-calcul_AV-202612290025.html"
+      }
+    ],
+    "status": "published",
+    "created_at": "2026-12-29T15:44:22.668533+00:00",
+    "content_available": true
+  },
+  {
     "id": "bbadaa35ca32c1ad",
     "title": "Jamais l'immobilier n'avait connu une chute aussi longue",
     "category": "Marché immobilier",
@@ -3828,125 +3962,5 @@
     "status": "published",
     "created_at": "2026-11-24T08:32:39.107308+00:00",
     "content_available": false
-  },
-  {
-    "id": "e5344e3d9ae38652",
-    "title": "Meublé de tourisme : le Sénat exempte les locations d'avant octobre, Airbnb change ses règles",
-    "category": "Réglementation",
-    "date": "Sat, 21 Nov 2026 06:55:52 GMT",
-    "published": "Sat, 21 Nov 2026 06:55:52 GMT",
-    "excerpt": "Meublé de tourisme : le Sénat exempte les locations d'avant octobre, Airbnb change ses règles Actual Immo",
-    "summary": "Meublé de tourisme : le Sénat exempte les locations d'avant octobre, Airbnb change ses règles Actual Immo",
-    "description": "Meublé de tourisme : le Sénat exempte les locations d'avant octobre, Airbnb change ses règles Actual Immo",
-    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&q=85",
-    "source_name": "Actual Immo",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05aHNMaUc1MDNjc19wcGh4aVFqODRIdjNjRWJxUW0tbFNibG5WWl9DQnhMQnhxMW1nTWl5X2dWLW95Z25Wd0JZZE5EV1ZVTU9tYW9RUHR5TU44UQ?oc=5",
-    "sections": [
-      {
-        "title": "Ce que l'on sait",
-        "paragraphs": [
-          "Meublé de tourisme : le Sénat exempte les locations d'avant octobre, Airbnb change ses règles Actual Immo",
-          "Les informations détaillées de cette publication ne sont pas disponibles dans notre collecte. Consultez la source originale pour en savoir plus."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Vérifier les textes officiels, leur date d'application et les règles de la commune concernée."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Ce que l'on sait",
-        "paragraphs": [
-          "Meublé de tourisme : le Sénat exempte les locations d'avant octobre, Airbnb change ses règles Actual Immo",
-          "Les informations détaillées de cette publication ne sont pas disponibles dans notre collecte. Consultez la source originale pour en savoir plus."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Vérifier les textes officiels, leur date d'application et les règles de la commune concernée."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Actual Immo",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05aHNMaUc1MDNjc19wcGh4aVFqODRIdjNjRWJxUW0tbFNibG5WWl9DQnhMQnhxMW1nTWl5X2dWLW95Z25Wd0JZZE5EV1ZVTU9tYW9RUHR5TU44UQ?oc=5"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-24T08:32:39.137748+00:00",
-    "content_available": false
-  },
-  {
-    "id": "dc56250781d53590",
-    "title": "Le DPE ce n'est pas que des lettres",
-    "category": "Marché immobilier",
-    "date": "Tue, 24 Nov 2026 04:59:36 GMT",
-    "published": "Tue, 24 Nov 2026 04:59:36 GMT",
-    "excerpt": "Le Diagnostic de performance énergétique (DPE) est censé classer les logements en fonction de leur consommation d'énergie et de leur isolation, avec des différences notables sur la facture de chauffage. Mais il subsiste ",
-    "summary": "Le Diagnostic de performance énergétique (DPE) est censé classer les logements en fonction de leur consommation d'énergie et de leur isolation, avec des différences notables sur la facture de chauffage. Mais il subsiste ",
-    "description": "Le Diagnostic de performance énergétique (DPE) est censé classer les logements en fonction de leur consommation d'énergie et de leur isolation, avec des différences notables sur la facture de chauffage. Mais il subsiste ",
-    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=85",
-    "source_name": "BFM Immo",
-    "source_url": "https://www.bfmtv.com/immobilier/renovation-travaux/le-dpe-ce-n-est-pas-que-des-lettres-la-facture-de-chauffage-peut-varier-de-960-a-2-600-euros-cet-hiver-entre-passoires-thermiques-et-logements-bien-isoles_AV-202611240103.html",
-    "sections": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Il est pourtant censé refléter, grâce à une simple lettre allant de A à G, le niveau de consommation énergétique de votre logement.",
-          "Les meilleures notes, de A à C, correspondent en principe à des biens récents et correctement isolés, qui consomment peu d'énergie l'hiver."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Tandis que les logements notés de E à G sont considérés comme des \"passoires thermiques\", qui consomment beaucoup d'énergie, ce qui pèse sur vos factures de chauffage.",
-          "Ces derniers font en ce moment l'objet de débats : depuis 2021, ils sont progressivement retirés du marché locatif , car considérés comme \"non-décents\" d'un point de vue énergétique."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "content": [
-      {
-        "title": "Les faits à retenir",
-        "paragraphs": [
-          "Il est pourtant censé refléter, grâce à une simple lettre allant de A à G, le niveau de consommation énergétique de votre logement.",
-          "Les meilleures notes, de A à C, correspondent en principe à des biens récents et correctement isolés, qui consomment peu d'énergie l'hiver."
-        ]
-      },
-      {
-        "title": "Les précisions apportées par la source",
-        "paragraphs": [
-          "Tandis que les logements notés de E à G sont considérés comme des \"passoires thermiques\", qui consomment beaucoup d'énergie, ce qui pèse sur vos factures de chauffage.",
-          "Ces derniers font en ce moment l'objet de débats : depuis 2021, ils sont progressivement retirés du marché locatif , car considérés comme \"non-décents\" d'un point de vue énergétique."
-        ]
-      },
-      {
-        "title": "À vérifier avant de prendre une décision",
-        "paragraphs": [
-          "Comparer les informations avec les données du marché immobilier local."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "BFM Immo",
-        "url": "https://www.bfmtv.com/immobilier/renovation-travaux/le-dpe-ce-n-est-pas-que-des-lettres-la-facture-de-chauffage-peut-varier-de-960-a-2-600-euros-cet-hiver-entre-passoires-thermiques-et-logements-bien-isoles_AV-202611240103.html"
-      }
-    ],
-    "status": "published",
-    "created_at": "2026-11-24T08:32:39.170538+00:00",
-    "content_available": true
   }
 ]
